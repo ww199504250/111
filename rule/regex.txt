@@ -1,4 +1,4 @@
-# Update time: 2026-12-23 12:43:05
+# Update time: 2026-12-24 02:38:12
 # Repo URL: AdGuard、AdGuardHome广告过滤规则合并/去重
 
 ###################################   合并/去重自以下规则   ####################################
@@ -84,6 +84,12 @@
 ||googleadservices.
 ||saxs.sina.
 ||adsame.
+@@||ulog*.*.com^$important
+@@||register*mi.com^
+||mishop.pandora.xiaomi.com.^
+@@||resolver*mi.com^
+@@||p*-ppx.byteimg.com^
+||report.*.qq.com^
 ||adx.
 ||adx-
 ||adsfs.
@@ -146,12 +152,6 @@ advertisers.js|
 ||advertise.
 ||ap*.pl520.com^
 ||tracker*.qcloud.com^
-@@||ulog*.*.com^$important
-@@||register*mi.com^
-||mishop.pandora.xiaomi.com.^
-@@||resolver*mi.com^
-@@||p*-ppx.byteimg.com^
-||report.*.qq.com^
 ||da.hornbach.*^
 ||admob.*^
 ||impservice*.youdao.com^
@@ -258,7 +258,6 @@ advertisers.js|
 ||mcs-va-*.tiktokv.com^
 ||events-api*.outfit7.com^
 ||linkexchange.
-||pangolin*.sgsnssdk.com^
 ||block.s*block.com^
 ||sgtm.fairmont.
 ||marketplace-*.hyprmx.com^
@@ -291,7 +290,6 @@ advertisers.js|
 ||hostingcloud.*.wasm^
 ||medialand.
 ||track.*.roku.com^
-||device-metrics-*.amazon.com^
 ||rusrestbest.
 ||install*.zonastat.com^
 ||v.newsportal*.ru^
@@ -313,7 +311,6 @@ advertisers.js|
 |load.sgtm.
 ||dw-informer-*.newsru.com^
 |piwik.
-||datacollector-*.dt.hicloud.com^
 ||mon-v*-boot.capcutapi.com^
 ||piwik.*.vn^
 ||letssex.
@@ -341,7 +338,6 @@ advertisers.js|
 ||logging.*.oci.oraclecloud.com^
 ||mf*.advantage.as^
 ||query*.petametrics.com^
-||buzzer.xhamster*
 ||fxhpaoxqyajvmdg.
 ||zbb.bbb.*.pics^
 ||flurry.agentportal-*.yahoodns.net^
@@ -381,7 +377,6 @@ advertisers.js|
 ||staging-*.ispot.tv^
 ||mon*.tiktokv.us^
 ||mtag-*.wedevs.com^
-||datacollector-*.dt.dbankcloud.cn^
 ||s*.skencituer.com^
 ||underclick.
 ||imp-*.jampp.com^
@@ -407,7 +402,6 @@ advertisers.js|
 ||tnc*.zijieapi.com^
 ||tracker.twenga.
 ||rehs.*.hu^
-||cdn*.swaxis.com^
 ||srmdata-*.com^
 ||use-trk*.bluevoox.com^
 ||log*.zijieapi.com^
@@ -454,7 +448,6 @@ advertisers.js|
 ||events-*.op.hicloud.com^
 ||vst.videolink.
 ||logs-*.rebxgame.com^
-||data-track*.yingxiong.com^
 ||geoloc*.geostats.ovh^
 ||telemetry.*.oraclecloud.com^
 |load.gtm.
@@ -497,6 +490,25 @@ advertisers.js|
 ||union*.365inews.com^
 ||touch.yesim.
 ||v*.sitecounter.site^
+||jq-ww.com  ^
+||mm03.cc  ^
+||ggzuhao.com  ^
+||last30geng20.top  ^
+||proesh.com  ^
+||rangpurart.com  ^
+||tnc3-bjlgy.snssdk.^
+||830sp.com  ^
+||778538.com  ^
+||jygj99128.com  ^
+||diyibanzhu^
+||785008.com  ^
+||taoguaji.com  ^
+||moneyds.cn  ^
+||only4gurus.com  ^
+||yzgdc.cc  ^
+||k999.cc  ^
+||49789c.com  ^
+||zzsqqx.shopjapan.co.^
 ||zazgiyoh*.world^
 ||zcchyr*.xyz^
 ||zabdybod*.club^
@@ -521,25 +533,6 @@ advertisers.js|
 ||zbc6hy*.live^
 ||gtlpa*.com^
 @@||cdn-msp*.18comic*.*^
-||jq-ww.com  ^
-||mm03.cc  ^
-||ggzuhao.com  ^
-||last30geng20.top  ^
-||proesh.com  ^
-||rangpurart.com  ^
-||tnc3-bjlgy.snssdk.^
-||830sp.com  ^
-||778538.com  ^
-||jygj99128.com  ^
-||diyibanzhu^
-||785008.com  ^
-||taoguaji.com  ^
-||moneyds.cn  ^
-||only4gurus.com  ^
-||yzgdc.cc  ^
-||k999.cc  ^
-||49789c.com  ^
-||zzsqqx.shopjapan.co.^
 ||fbia.*.cn^
 ||sat29.so*koaq.com^
 ||bbcbbi.*.com^
@@ -585,6 +578,7 @@ analytics-*.aasaam.com
 ||collector-*.px-cdn.net^
 ||adapi*.boomplaymusic.com^
 ||ax.*.ifeng.com^
+||datacollector-*.dt.dbankcloud.cn^
 ||analytics*.clickdimensions.com^
 ||bi-eventtracker-*.amazonaws.com^
 ||advertising.civitai.
@@ -616,6 +610,7 @@ analytics-*.aasaam.com
 ||basvformu*.xyz^
 ||adserver.*.yahoodns.net^
 ||c*hit.zerkalo.io^
+||pangolin*.sgsnssdk.com^
 ||ads-*.v.ssp.yahoo.com^
 ||client.rum.*.amazonaws.com^
 @@||mc.*.exacttarget.com^
@@ -638,6 +633,7 @@ analytics-*.aasaam.com
 ||beacons*.gvt3.com^
 ||ads*.bojijulebu.com^
 ||ac*.faxingchina.com^
+||cdn*.swaxis.com^
 @@||api-v*.trbo.com^
 ||adimg*.search.naver.net^
 ||clickstream-*.homedepot.com^
@@ -659,6 +655,7 @@ analytics-*.aasaam.com
 ||advert*.livesportmedia.eu^
 ||matomo.*.vn^
 ||appanalysis*.banggood.com^
+||device-metrics-*.amazon.com^
 ||api*.batmobi.net^
 ||applog*.matrix.easebar.com^
 ||adi*.cnool.net^
@@ -673,6 +670,7 @@ analytics-*.aasaam.com
 ||aff*.kolektiva.net^
 ||adx-*.dbankedge.cn^
 ||banner.*.tccapis.com^
+||data-track*.yingxiong.com^
 ||agatha-log-service-*.a.run.app^
 ||cdn-adn-*.rayjump.com^
 ||黑名单仅用于测试.com^
@@ -685,6 +683,7 @@ analytics-*.aasaam.com
 ||adverticum.*.hu^
 ||ad*.zonaplus.tv^
 ||collect-v*.51.la^
+||datacollector-*.dt.hicloud.com^
 ||logger-*.dailymotion.com^
 ||ad-host-backup-*.aliyuncs.com^
 ||cl*.k5a.io^
@@ -722,14 +721,27 @@ analytics-*.aasaam.com
 ||analytics*.prezly.com^
 ||1080.x.90.
 ||button.blogs.yandex.
+||buzzer.xhamster*
 ||collector.xhamster*.
 ||attr-logs.*.amazonaws.com^
 ||collector*.ex.co^
 ||analytics.*.sky.com^
 ||local^
+||adv*.clickadu.*
+||xxsmtz*.com^
+admonclick_union_
+||23.109.82.
+||app2.*dfs.com^
+Banner-Adv
+||158.247.208.
+Banner-Ad
+||142.91.159.
+||cas.*.criteo.com^
+||acookie.*.gif?
+|167.206.10.148^
+||23.109.87.
 ||fra-*.braze.eu^
 ||pangolin-sdk-toutiao*.com^
-||us.*.qwadro.com^
 ||aj2*.online^
 ||ping*.qq.com^
 ||player-feedback*.glomex.*^
@@ -757,7 +769,6 @@ analytics-*.aasaam.com
 ||promo-*.vercel.app^
 ||tblog-*.kgslb.com^
 ||ajx*.online^
-||cas.*.criteo.com^
 ||n*adserv.com^
 ||p2pup*.gamedl.qq.com^
 ||qn-*pcdn.cdn.msstatic.com^
@@ -795,18 +806,6 @@ analytics-*.aasaam.com
 ||firebaselogging-*.googleapis.com^
 ||gads*z.com^
 ||ad.*.xiaomi.com^
-||adv*.clickadu.*
-Banner-Adv
-||158.247.208.
-||xxsmtz*.com^
-admonclick_union_
-||23.109.82.
-||app2.*dfs.com^
-Banner-Ad
-||142.91.159.
-||acookie.*.gif?
-|167.206.10.148^
-||23.109.87.
 ||ads*.opensubtitles.org^
 ||gamenguide.com*adbk
 rgmechanicsgames.com*VPN.exe
@@ -818,6 +817,7 @@ rgmechanicsgames.com*VPN.exe
 ||itechpost.com*adbk
 Banner468x60
 CV-4923
+||us.*.qwadro.com^
 ||onetrust.
 |adjar.gotrackier.com^
 |solutions.invocacdn.com^
@@ -1105,7 +1105,6 @@ CV-4923
 |vpaid.springserve.com^
 |moengagewebsdk.imgix.net^
 |appnexus.net^
-|pdn.adingo.jp^
 |widget.par.vip.prod.criteo.com^
 |validate.onecount.net^
 |sulake.pushwoosh.com^
@@ -1370,7 +1369,6 @@ CV-4923
 |gbc4.da.us.criteo.com^
 |logic.anzuinfra.com^
 |am5.vip.prod.criteo.net^
-|mobile.confsettings.com^
 |mboxedge17.tt.omtrdc.net^
 |global.proper.io^
 |click.gowadogo.com^
@@ -1864,7 +1862,6 @@ CV-4923
 |dickssportinggoods.demdex.net^
 |mediaforce.grapeshot.co.uk^
 |mplusps.ims.vodafone.com^
-|sdk8.ibm.xtify.com^
 |marketingassets.staples.com.edgekey.net^
 |static.startappservice.com^
 |a1.api.bbc.co.uk^
@@ -1941,7 +1938,6 @@ CV-4923
 |www.lightboxcdn.com^
 |yieldlab.net.edgekey.net^
 |lbal.wowanalytics.co.uk^
-|invocacdn.com^
 |sin2.ipromote.com^
 |bms.zeptolab.com^
 |media.evolv.ai^
@@ -3235,7 +3231,6 @@ CV-4923
 |b.stats.paypal.com^
 |entree.igetget.com^
 |www.npttech.com^
-|ip1.cdn.stickyadstv.com.akadns.net^
 |cdn.adaptv.advertising.com^
 |cdn.petametrics.com^
 |5290727.fls.doubleclick.net^
@@ -3704,7 +3699,6 @@ CV-4923
 |st.dynamicyield.com^
 |register.appsflyer.com^
 |sdk.im.jiguang.cn^
-|ipds.adrta.com^
 |pmir.3g.qq.com^
 |cdn.onthe.io^
 |sanalytics.verizon.com^
@@ -3784,7 +3778,6 @@ CV-4923
 |analytics.getshogun.com^
 |hbrc.pubnative.net^
 |outcome.supersonicads.com^
-|med.heyzap.com^
 |a1359.casalemedia.com^
 |adjust.net.in^
 |cdn.revjet.com^
@@ -4196,7 +4189,6 @@ CV-4923
 |i.matheranalytics.com^
 |wildcard.marketo.net.edgekey.net^
 |api.vungle.com^
-|insightexpressai.com.edgekey.net^
 |open.adview.cn^
 |f.gm.mob.com^
 |evidon.com.edgekey.net^
@@ -4494,7 +4486,6 @@ CV-4923
 |sp.analytics.yahoo.com^
 |gu.dyntrk.com^
 |cd.adition.com^
-|cdn.keywee.co^
 |tg.dr.socdm.com^
 |cdn.justuno.com^
 |tag.yieldoptimizer.com^
@@ -4589,7 +4580,6 @@ CV-4923
 |e.apsalar.com^
 |a3409.casalemedia.com^
 |api.omnilocal.ai^
-|gcd.mmstat.com^
 |ravm.tv^
 |lg3.media.net^
 |widget.as.criteo.com^
@@ -4610,7 +4600,6 @@ CV-4923
 |analytics.vendemore.com^
 |a3495.casalemedia.com^
 |tags.premiumads.com.br^
-|async01.admantx.com^
 |video.adaptv.advertising.com^
 |autocomplete.demandbase.com^
 ||safety-profiles-fb-ads-*.vercel.app^
@@ -4922,7 +4911,6 @@ CV-4923
 |sdk.api.kaffnet.com^
 |vap6ewr1.lijit.com^
 |api.tusdk.com^
-|a1442.casalemedia.com^
 |events.redditmedia.com^
 |gocarrot.com^
 |matomy.com^
@@ -5096,7 +5084,6 @@ CV-4923
 |mobileposse.com^
 |eastads.simpli.fi^
 |netmng.com^
-|assistjs.skimresources.com^
 |adtarget.com.tr^
 |pangle.io.edgekey.net^
 |fls.doubleclick.net^
@@ -5205,7 +5192,6 @@ CV-4923
 |ads.vrvm.com^
 |cdn.madkudu.com^
 ||agripro-fr-*.com^
-|conversions.adaptv.advertising.com^
 |tracking.rus.miui.com^
 |cdn.adspirit.de^
 |aniview.com.edgekey.net^
